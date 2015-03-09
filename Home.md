@@ -19,7 +19,7 @@ special support classes (unnecessary, but demonstrating an important DI feature)
 * AppSpringAutoScan.java // Spring in package autoscan mode and @Configuration registry 
 
 ## Comments
-* Spring autoscan: one of the standard ways to use Spring, but xml configuration is the most popular, I don't show it in this comparison, because xml isn't cool in 2015 :)
+* Spring autoscan with java configuration: one of the standard ways to use Spring, but xml configuration is the most popular, I don't show it in this comparison, because xml isn't cool in 2015 :)
 * Spring "direct": actually I've never seen any app using Spring in this way, I just wanted to make Spring behave as close to Picocontainer as possible and quite succeeded.
 
 ## Warning
