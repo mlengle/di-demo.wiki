@@ -20,7 +20,7 @@ special support classes (unnecessary, but demonstrating an important DI feature)
 
 ## Comments
 * Spring autoscan with java configuration: one of the standard ways to use Spring, but xml configuration is the most popular, I don't show it in this comparison, because xml isn't cool in 2015 :)
-* Spring "direct": actually I've never seen any app using Spring in this way, I just wanted to make Spring behave as close to Picocontainer as possible and quite succeeded.
+* Spring "direct": actually I've never seen any app using Spring in this way, I just wanted to make Spring behave as close to Picocontainer as possible and mostly succeeded. 
 
 ## Warning
 Many things are different in those containers under the hood, the goal of the demo was to show the difference in terms of end user syntax and implementation of few useful features. However real life benefits and flaws can also lay in their internal implementaion.
