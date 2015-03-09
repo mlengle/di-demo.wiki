@@ -23,4 +23,4 @@ special support classes (unnecessary, but demonstrating an important DI feature)
 * Spring "direct": actually I've never seen any app using Spring in this way, I just wanted to make Spring behave as close to Picocontainer as possible and mostly succeeded. 
 
 ## Warning
-Many things are different in those containers under the hood, the goal of the demo was to show the difference in terms of end user syntax and implementation of few useful features. However real life benefits and flaws can also lay in their internal implementaion.
+Many things are different in those containers under the hood, the goal of the demo was to show the difference in terms of end user syntax and implementation of few useful features. However real life benefits and flaws can also lay in containers' internal implementation.
